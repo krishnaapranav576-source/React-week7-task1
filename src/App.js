@@ -1,6 +1,6 @@
 import Card from "./components/card";
 import imagecard from "./data/imagecard";
-import style from "./App.css";
+import "./App.css";
 
 function App(){
   return(<div className="Cardgal">{
